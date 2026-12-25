@@ -16,7 +16,7 @@ date: 2020-06-21 18:52:29
 
 - Chen, W., P. Hu, T. Ma, R. Wu, L. Wang, J. Piao, S. Chen, **P. Xu**., L. Chen, Q. Cai, and R. Zhang, 2026: Understanding variability and change in the East Asian monsoon evolution and associated extreme events in a warming climate, *Advances in Atmospheric Sciences*, accepted. doi: 10.1007/s00376-026-6746-5
 
-- Liu, X., Z. Zhu, S. Qiao, and **P. Xu**: A manipulator of the extreme precipitation in South China behind the tropical sea surface temperature: the polar front jet. *Communications Earth & Environment*, accepted.
+- Liu, X., Z. Zhu, S. Qiao, and **P. Xu**: Polar front jet regulates tropical sea surface temperature impacts on South China extreme precipitation. *Communications Earth & Environment*, accepted.
 
 - Cui, W., W. Yang, X. Shen, M. Gao, **P. Xu**, W. Zhang, and L. Wang, 2026: [A multi-dimensional characterization of cold waves affecting China and their variability](https://jmr.cmsjournal.net/article/doi/10.1007/s13351-027-6109-x). *Journal of Meteorological Research*. DOI: 10.1007/s13351-027-6109-x
 
