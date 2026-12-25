@@ -2,9 +2,6 @@
 title: 学术论文
 date: 2020-06-21 18:52:29
 ---
-
-## 已投稿论文
-
 - Wang, Z., **P. Xu**<sup>&#42;</sup>, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia. *Environmental Research Letters*, submitted.
 
 - Wan, T., X. Shen, Y. Lu, W. Zhang, **P. Xu**, W. Son, and L. Wang, 2026: QBO Phase Modulates the Seasonal Prediction Skill of Eurasian Winter Surface Air Temperature. *Journal of Geophysical Research: Atmospheres*, in revision.
@@ -16,8 +13,6 @@ date: 2020-06-21 18:52:29
 - **Xu, P.**, L. Yuan, and L. Wang, 2026: An Eulerian time-integrated framework for attributing low-frequency temperature anomalies. *Journal of Geophysical Research: Atmospheres*, in revision.
 
 - **Xu, P.**, J. Methven, J. Screen, W. Chen, G. Vallis, X. Shen, and L. Wang, 2026: The Northern Hemisphere high-latitude baroclinic waveguide: Formation and seasonality. Submitted.
-
-## 已发表论文
 
 - Chen, W., P. Hu, T. Ma, R. Wu, L. Wang, J. Piao, S. Chen, **P. Xu**, L. Chen, Q. Cai, and R. Zhang, 2026: [Understanding variability and change in the East Asian monsoon evolution and associated extreme events in a warming climate](https://doi.org/10.1007/s00376-026-6746-5). *Advances in Atmospheric Sciences*, accepted.
 
