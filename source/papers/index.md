@@ -2,25 +2,26 @@
 title: 学术论文
 date: 2020-06-21 18:52:29
 ---
-- Wan, T., X. Shen, Y. Lu, W. Zhang, **P. Xu**, W. Son, and L. Wang, 2026: QBO Phase Modulates the Seasonal Prediction Skill of Eurasian Winter Surface Air Temperature,  *Journal of Geophysical Research-Atmospheres*, submitted.
+- Wang, Z., **P. Xu#**, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia, *Environmental Research Letters*, submitted
+- Wan, T., X. Shen, Y. Lu, W. Zhang, **P. Xu**, W. Son, and L. Wang, 2026: QBO Phase Modulates the Seasonal Prediction Skill of Eurasian Winter Surface Air Temperature,  *Journal of Geophysical Research-Atmospheres*, in revision.
 
-- Chen, W., P. Hu, T. Ma, R. Wu, L. Wang, J. Piao, S. Chen, **P. Xu**., L. Chen, Q. Cai, and R. Zhang, 2026: Understanding variability and change in the East Asian monsoon evolution and associated extreme events in a warming climate, *Advances in Atmospheric Sciences*, submitted
-
-- Chen, Y, L. Wang, K. Hu, and **P. Xu**, 2026: How do stationary eddies force zonal-mean momentum in the tropics? *Journal of the Atmospheric Sciences*, submitted
+- Chen, Y, L. Wang, K. Hu, and **P. Xu**, 2026: How do stationary eddies force zonal-mean momentum in the tropics? *Journal of the Atmospheric Sciences*, in revision
 
 - **Xu, P.**, L. Han, and L. Wang, 2026: Contrasting life cycles of British–Baikal Corridor events: Energetics and North Atlantic SST precursors, *Journal of Climate*, submitted.
 
-- **Xu, P.**, H. Fang, Z. Dong, and L. Wang, 2026: Record-breaking 2026 early-winter Antarctic Peninsula heatwave amplified by eastward-shifting tropical convection, *Geophys. Res. Lett.*, submitted.
-
-- **Xu, P.**, L. Yuan, and L. Wang, 2026: A Eulerian time-integrated framework for attributing low-frequency temperature anomalies. *Journal of Geophysical Research-Atmospheres*, submitted.
+- **Xu, P.**, L. Yuan, and L. Wang, 2026: A Eulerian time-integrated framework for attributing low-frequency temperature anomalies. *Journal of Geophysical Research-Atmospheres*, in revision.
 
 - **Xu, P.**, J. Methven, J. Screen, W. Chen, G. Vallis, X. Shen, and L. Wang, 2026: The Northern Hemisphere high-latitude baroclinic waveguide: formation and seasonality, submitted.
 
-- Liu, X., Z. Zhu, S. Qiao, and **P. Xu**: A manipulator of the extreme precipitation in South China behind the tropical sea surface temperature: the polar front jet. *Communications Earth & Environment*, in revision.
+- Chen, W., P. Hu, T. Ma, R. Wu, L. Wang, J. Piao, S. Chen, **P. Xu**., L. Chen, Q. Cai, and R. Zhang, 2026: Understanding variability and change in the East Asian monsoon evolution and associated extreme events in a warming climate, *Advances in Atmospheric Sciences*, accepted. doi: 10.1007/s00376-026-6746-5
+
+- Liu, X., Z. Zhu, S. Qiao, and **P. Xu**: A manipulator of the extreme precipitation in South China behind the tropical sea surface temperature: the polar front jet. *Communications Earth & Environment*, accepted.
 
 - Cui, W., W. Yang, X. Shen, M. Gao, **P. Xu**, W. Zhang, and L. Wang, 2026: [A multi-dimensional characterization of cold waves affecting China and their variability](https://jmr.cmsjournal.net/article/doi/10.1007/s13351-027-6109-x). *Journal of Meteorological Research*. DOI: 10.1007/s13351-027-6109-x
 
-- **Xu, P.**, L. Yuan, L. Wang, and J. Zscheischler, 2026: Concurrent Eurasian heatwaves will intensify beyond mean warming. *Geophys. Res. Lett.*, 53, e2026GL123850.
+- **Xu, P.**, H. Fang, Z. Dong, and L. Wang, 2026: [Record-breaking 2026 early-winter Antarctic Peninsula heatwave amplified by eastward-shifting tropical convection](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574), *Geophys. Res. Lett.*, **53**, e2026GL126574.
+
+- **Xu, P.**, L. Yuan, L. Wang, and J. Zscheischler, 2026: [Concurrent Eurasian heatwaves will intensify beyond mean warming](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123850). *Geophys. Res. Lett.*, 53, e2026GL123850.
 
 - **Xu, P.**, L. Yuan, L. Wang, and Z. Dong, 2026: [Seasonality of waveguide teleconnections along the summertime polar front jet over Eurasia](https://journals.ametsoc.org/view/journals/clim/39/12/JCLI-D-25-0316.1.xml). *Journal of Climate.*, **39**, 3419–3435.
 
