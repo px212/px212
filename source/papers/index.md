@@ -2,7 +2,7 @@
 title: 学术论文
 date: 2020-06-21 18:52:29
 ---
-- Wang, Z., **P. Xu<sup>&#42;</sup>**, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia. *Environmental Research Letters*, submitted.
+- Wang, Z., **P. Xu\***, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia. *Environmental Research Letters*, submitted.
 
 - Wan, T., X. Shen, Y. Lu, W. Zhang, **P. Xu**, W. Son, and L. Wang, 2026: QBO Phase Modulates the Seasonal Prediction Skill of Eurasian Winter Surface Air Temperature. *Journal of Geophysical Research: Atmospheres*, in revision.
 
@@ -28,7 +28,7 @@ date: 2020-06-21 18:52:29
 
 - **Xu, P.**, J. Screen, L. Wang, T. Woollings, H. Fan, M. Patterson, and Z. Dong, 2025: [Impact of Asian Summer Monsoon on the 2021 Pacific Northwest Heatwave: *Can It? Did It?*](https://doi.org/10.1029/2025GL117205). *Geophysical Research Letters*, **52**, e2025GL117205.
 
-- Xiao, H., **P. Xu<sup>&#42;</sup>**, and L. Wang<sup>&#42;</sup>, 2024: [The Unprecedented 2023 North China Heatwaves and Their S2S Predictability](https://doi.org/10.1029/2023GL107642). *Geophysical Research Letters*, **51**, e2023GL107642.
+- Xiao, H., **P. Xu\***, and L. Wang\*, 2024: [The Unprecedented 2023 North China Heatwaves and Their S2S Predictability](https://doi.org/10.1029/2023GL107642). *Geophysical Research Letters*, **51**, e2023GL107642.
 
 - 王林，**徐霈强**，2024：[北半球夏季急流遥相关：进展与展望](https://doi.org/10.3878/j.issn.1006-9895.2311.23322)。《大气科学》，**48**（1），287–304。
 
