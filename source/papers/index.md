@@ -3,6 +3,7 @@ title: 学术论文
 date: 2020-06-21 18:52:29
 ---
 - Wang, Z., **P. Xu#**, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia, *Environmental Research Letters*, submitted
+  
 - Wan, T., X. Shen, Y. Lu, W. Zhang, **P. Xu**, W. Son, and L. Wang, 2026: QBO Phase Modulates the Seasonal Prediction Skill of Eurasian Winter Surface Air Temperature,  *Journal of Geophysical Research-Atmospheres*, in revision.
 
 - Chen, Y, L. Wang, K. Hu, and **P. Xu**, 2026: How do stationary eddies force zonal-mean momentum in the tropics? *Journal of the Atmospheric Sciences*, in revision
