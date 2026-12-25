@@ -3,9 +3,7 @@ title: 学术论文
 date: 2020-06-21 18:52:29
 ---
 
-<sup>&#42;</sup> 表示为通讯作者
-
-## 已投稿及修回中的论文
+## 已投稿论文
 
 - Wang, Z., **P. Xu**<sup>&#42;</sup>, F. Luo, and L. Wang, 2026: Circulation and soil moisture shape simulated surface responses to the summer waveguide pattern over northern Eurasia. *Environmental Research Letters*, submitted.
 
@@ -19,13 +17,11 @@ date: 2020-06-21 18:52:29
 
 - **Xu, P.**, J. Methven, J. Screen, W. Chen, G. Vallis, X. Shen, and L. Wang, 2026: The Northern Hemisphere high-latitude baroclinic waveguide: Formation and seasonality. Submitted.
 
-## 已接收论文
+## 已发表论文
 
 - Chen, W., P. Hu, T. Ma, R. Wu, L. Wang, J. Piao, S. Chen, **P. Xu**, L. Chen, Q. Cai, and R. Zhang, 2026: [Understanding variability and change in the East Asian monsoon evolution and associated extreme events in a warming climate](https://doi.org/10.1007/s00376-026-6746-5). *Advances in Atmospheric Sciences*, accepted.
 
 - Liu, X., Z. Zhu, S. Qiao, and **P. Xu**: Polar front jet regulates tropical sea surface temperature impacts on South China extreme precipitation. *Communications Earth & Environment*, accepted.
-
-## 已发表论文及专著章节
 
 - Cui, W., W. Yang, X. Shen, M. Gao, **P. Xu**, W. Zhang, and L. Wang, 2026: [A multi-dimensional characterization of cold waves affecting China and their variability](https://doi.org/10.1007/s13351-027-6109-x). *Journal of Meteorological Research*.
 
